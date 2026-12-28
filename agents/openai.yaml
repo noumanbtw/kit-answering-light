@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kit and the Answering Light"
+  short_description: "Create Kit character art and Kit and the Answering Light animated shorts"
+  default_prompt: "Use $kit-answering-light to create a short animated mystery starring Kit."
